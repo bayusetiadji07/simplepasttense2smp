@@ -1,0 +1,6 @@
+{
+  "name": "Simple Past Adventure",
+  "description": "Travel to the Past, Master Your English! Interactive Simple Past Tense learning adventure for Grade VIII SMP students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
